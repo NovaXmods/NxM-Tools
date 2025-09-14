@@ -60,12 +60,9 @@ export function SidebarNav() {
               <SidebarMenuButton
                 isActive={pathname === item.href}
                 tooltip={{ children: item.label, side: 'right' }}
-                asChild
               >
-                <div>
-                  <item.icon />
-                  <span>{item.label}</span>
-                </div>
+                <item.icon />
+                <span>{item.label}</span>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
@@ -77,12 +74,9 @@ export function SidebarNav() {
               <SidebarMenuButton
                 isActive={pathname === item.href}
                 tooltip={{ children: item.label, side: 'right' }}
-                asChild
               >
-                <div>
-                  <item.icon />
-                  <span>{item.label}</span>
-                </div>
+                <item.icon />
+                <span>{item.label}</span>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>

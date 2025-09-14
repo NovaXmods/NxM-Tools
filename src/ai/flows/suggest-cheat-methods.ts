@@ -45,6 +45,14 @@ const prompt = ai.definePrompt({
   name: 'suggestCheatMethodsPrompt',
   input: {schema: SuggestCheatMethodsInputSchema},
   output: {schema: SuggestCheatMethodsOutputSchema},
+  config: {
+    safetySettings: [
+      {
+        category: 'HARM_CATEGORY_DANGEROUS_CONTENT',
+        threshold: 'BLOCK_NONE',
+      },
+    ],
+  },
   prompt: `You are an AI agent specializing in suggesting and injecting optimal cheat methods into target applications, adapting to the game\'s environment.
 
   Based on the game environment description, target application details, and desired cheat behavior, suggest a list of optimal cheat methods and provide detailed injection instructions and a risk assessment for each method.
