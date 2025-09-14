@@ -1,6 +1,6 @@
 import { redirect } from 'next/navigation';
 
 export default function RootPage() {
-  redirect('/auto-hook');
+  redirect('/welcome');
   return null;
 }

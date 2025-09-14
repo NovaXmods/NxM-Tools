@@ -22,11 +22,13 @@ import {
   Sparkles,
   Syringe,
   Wand2,
+  Rocket
 } from 'lucide-react';
 import { Logo } from '@/components/icons';
 import Link from 'next/link';
 
 const menuItems = [
+  { href: '/welcome', label: 'Panduan', icon: Rocket },
   { href: '/auto-hook', label: 'Auto Hooking', icon: Anchor },
   { href: '/tracer', label: 'Tracer', icon: Footprints },
   { href: '/enum-generator', label: 'Enum Generation', icon: List },
